@@ -1,0 +1,23 @@
+{
+  "name": "@indragni/decibel-meter-widget",
+  "version": "1.0.0",
+  "description": "A browser microphone widget that estimates sound level locally.",
+  "type": "module",
+  "exports": "./widget.js",
+  "files": [
+    "widget.js"
+  ],
+  "sideEffects": true,
+  "license": "MIT",
+  "homepage": "https://livedecibelmeter.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/indragni/decibel-meter-widget.git"
+  },
+  "keywords": [
+    "web-component",
+    "widget",
+    "web-audio",
+    "sound-meter"
+  ]
+}

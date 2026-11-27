@@ -8,13 +8,17 @@ export class DecibelMeterWidget extends HTMLElement {
         :host { display: block; max-width: 24rem; font: 1rem system-ui; }
         section { padding: 1rem; color: #102c43; background: #f5f9fc; border: 1px solid #adc6d9; border-radius: 1rem; }
         output { display: block; margin-block: .5rem; font: 700 3rem ui-monospace, monospace; }
-        button { padding: .6rem 1rem; background: #006fc4; color: white; border: 0; border-radius: .4rem; font: inherit; }
+        button { padding: .6rem 1rem; background: #006fc4; color: white; border: 0; border-radius: .4rem; font: inherit; /* tells-ok: intervaltimer-phone.jpg (saturated primary button) */ }
+        .credit { margin-top: .5rem; color: #405b70; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+        .credit a { color: inherit; text-decoration: underline; }
+        :host([no-credit]) .credit { display: none; }
       </style>
       <section aria-label="Decibel Meter">
         <output aria-live="off" aria-label="Relative sound level">—</output>
         <button type="button">Start listening</button>
         <p role="status"></p>
         <small>Relative level in dBFS. Audio stays in your browser.</small>
+        <div class="credit">Free tool by <a href="https://livedecibelmeter.com/">livedecibelmeter.com</a></div>
       </section>`;
     this.shadowRoot.querySelector('button').onclick = () => {
       if (this.#session) this.#stop();
